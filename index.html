@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Bernardo Henriques – Web Developer & Brand Designer. Futuristic, results-driven web solutions at prices that outperform the market."/>
+  <meta name="keywords" content="web developer, brand designer, portfolio, Bernardo Henriques, Pombal, Leiria"/>
+  <meta property="og:title" content="Bernardo Henriques | Web Developer & Brand Designer"/>
+  <meta property="og:description" content="Affordable, results-driven web development and branding solutions."/>
+  <title>Bernardo Henriques | Web Developer & Brand Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<!-- ========= FLOATING CONTACT BUTTON ========= -->
+<a href="#contact" class="float-contact" id="float-contact" aria-label="Contact me">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.92 17z"/></svg>
+  <span data-i18n="float.contact">Contact Me</span>
+</a>
+
+<!-- ========= NAVBAR ========= -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <span class="logo-text">BH</span>
+      <div class="logo-dot"></div>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+      <li><a href="#services" data-i18n="nav.services">Services</a></li>
+      <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+      <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+      <li><a href="#beyond" data-i18n="nav.beyond">Beyond Dev</a></li>
+      <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
+      <li><a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="lang-toggle" id="lang-toggle" aria-label="Toggle Language">
+        <span class="lang-active" id="lang-label">EN</span>
+        <div class="lang-indicator"></div>
+      </button>
+      <button class="nav-cta" id="nav-cta" data-i18n="nav.cta">Let's Talk</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ========= HERO ========= -->
+<section class="hero" id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge" id="hero-badge">
+      <div class="badge-dot"></div>
+      <span data-i18n="hero.badge">Available for Projects</span>
+    </div>
+    <h1 class="hero-title" id="hero-title">
+      <span class="hero-name">Bernardo<br/>Henriques</span>
+    </h1>
+    <p class="hero-subtitle" id="hero-subtitle" data-i18n="hero.subtitle">Web Developer & Brand Designer</p>
+    <p class="hero-desc" id="hero-desc" data-i18n="hero.desc">I build digital experiences that convert. From concept to launch — crafted with precision, delivered with passion.</p>
+    <div class="hero-actions">
+      <a href="#portfolio" class="btn-primary" data-i18n="hero.cta1">View My Work</a>
+      <a href="#contact" class="btn-ghost" data-i18n="hero.cta2">Start a Project</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-number">15+</span>
+        <span class="stat-label" data-i18n="stat.projects">Projects Delivered</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number">100%</span>
+        <span class="stat-label" data-i18n="stat.satisfaction">Client Satisfaction</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number">3+</span>
+        <span class="stat-label" data-i18n="stat.years">Years Experience</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-photo-area">
+    <div class="photo-ring outer-ring"></div>
+    <div class="photo-ring mid-ring"></div>
+    <div class="photo-ring inner-ring"></div>
+    <div class="photo-container" id="photo-container">
+      <div class="photo-placeholder">
+        <div class="photo-upload-hint">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+          <span data-i18n="photo.placeholder">Your Photo</span>
+        </div>
+      </div>
+    </div>
+    <div class="floating-badge location-badge">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      <span>Pombal, Leiria</span>
+    </div>
+    <div class="floating-badge skill-badge">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      <span>Full-Stack</span>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span data-i18n="hero.scroll">Scroll</span>
+  </div>
+</section>
+
+<!-- ========= PROTOTYPE GUARANTEE ========= -->
+<section class="prototype-section" id="prototype">
+  <div class="container">
+    <div class="proto-inner">
+      <div class="proto-left">
+        <div class="proto-tag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span data-i18n="proto.tag">My Promise</span>
+        </div>
+        <h2 class="proto-title" data-i18n="proto.title">You See It Working Before You Decide.</h2>
+        <p class="proto-desc" data-i18n="proto.desc">Before any contract, before any payment — I build a working prototype of your project and show it to you at our first real meeting. You sit down, you click through your own website. Only then do we talk about moving forward.</p>
+        <div class="proto-points">
+          <div class="proto-point">
+            <div class="proto-point-icon">✓</div>
+            <span data-i18n="proto.p1">No mockup images. A real, clickable prototype.</span>
+          </div>
+          <div class="proto-point">
+            <div class="proto-point-icon">✓</div>
+            <span data-i18n="proto.p2">Zero commitment until you love what you see.</span>
+          </div>
+          <div class="proto-point">
+            <div class="proto-point-icon">✓</div>
+            <span data-i18n="proto.p3">You walk into the meeting knowing exactly what you're paying for.</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn-primary proto-cta" data-i18n="proto.cta">Book Your Free Prototype Meeting</a>
+      </div>
+      <div class="proto-right">
+        <div class="proto-visual">
+          <div class="proto-browser">
+            <div class="proto-browser-bar">
+              <div class="proto-browser-dots"><span></span><span></span><span></span></div>
+              <div class="proto-browser-url">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span>yoursite.com</span>
+              </div>
+            </div>
+            <div class="proto-browser-body">
+              <div class="proto-mockup-hero"></div>
+              <div class="proto-mockup-nav">
+                <div class="pmn-logo"></div>
+                <div class="pmn-links"><span></span><span></span><span></span></div>
+              </div>
+              <div class="proto-mockup-content">
+                <div class="pmc-title"></div>
+                <div class="pmc-sub"></div>
+                <div class="pmc-btn"></div>
+              </div>
+              <div class="proto-cursor">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M4 0l16 12-7 2-4 8z"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="proto-badge-float">
+            <div class="proto-badge-icon">⚡</div>
+            <div>
+              <strong data-i18n="proto.badge.title">Ready in 48h</strong>
+              <span data-i18n="proto.badge.sub">Before your first meeting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= PRICING ========= -->
+<section class="section pricing-section" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="pricing.tag">Pricing</span>
+      <h2 class="section-title" data-i18n="pricing.title">Real Value. Fair Prices.</h2>
+      <p class="section-desc" data-i18n="pricing.desc">Premium quality at prices that make sense. No hidden fees, no inflated agency rates — just results you can afford.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3 data-i18n="plan.starter.name">Starter</h3>
+          <div class="pricing-amount">
+            <span class="price-currency">€</span>
+            <span class="price-value">199</span>
+          </div>
+          <p data-i18n="plan.starter.sub">Perfect for small businesses &amp; individuals</p>
+        </div>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f1">1–3 Page Website</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f2">Responsive Design</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f3">Contact Form Integration</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f4">SEO Basics</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f5">1 Month Support</span></li>
+        </ul>
+        <a href="#contact" class="pricing-cta outline" data-i18n="plan.cta">Get Started</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="pricing-badge" data-i18n="plan.popular">Most Popular</div>
+        <div class="pricing-header">
+          <h3 data-i18n="plan.pro.name">Professional</h3>
+          <div class="pricing-amount">
+            <span class="price-currency">€</span>
+            <span class="price-value">499</span>
+          </div>
+          <p data-i18n="plan.pro.sub">For growing businesses that need more</p>
+        </div>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f1">Up to 8 Pages</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f2">Custom Design &amp; Animations</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f3">CMS Integration</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f4">Advanced SEO</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f5">Brand Identity Design</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f6">3 Months Support</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f7">Performance Analytics</span></li>
+        </ul>
+        <a href="#contact" class="pricing-cta" data-i18n="plan.cta">Get Started</a>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3 data-i18n="plan.custom.name">Custom</h3>
+          <div class="pricing-amount">
+            <span class="price-currency"></span>
+            <span class="price-value" style="font-size:2rem;" data-i18n="plan.custom.price">Let's Talk</span>
+          </div>
+          <p data-i18n="plan.custom.sub">Complex projects tailored to your needs</p>
+        </div>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f1">E-commerce Stores</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f2">Full Brand Identity</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f3">Web Application</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f4">Marketing Strategy</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f5">Ongoing Monthly Retainer</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f6">Priority Support</span></li>
+        </ul>
+        <a href="#contact" class="pricing-cta outline" data-i18n="plan.contact">Contact Me</a>
+      </div>
+    </div>
+    <!-- MONTHLY SERVICES -->
+    <div class="monthly-services">
+      <div class="monthly-services-header">
+        <h3 data-i18n="monthly.title">Monthly Services</h3>
+        <p data-i18n="monthly.sub">Keep your site running and growing — every month.</p>
+      </div>
+      <div class="monthly-cards">
+        <div class="monthly-card">
+          <div class="monthly-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="monthly-info">
+            <h4 data-i18n="monthly.maintenance.title">Website Maintenance</h4>
+            <p data-i18n="monthly.maintenance.desc">Updates, bug fixes, hosting management, security monitoring and backups — so you never have to worry about the technical side.</p>
+          </div>
+          <div class="monthly-price">
+            <span class="monthly-amount"><span class="monthly-currency">€</span><span data-i18n="monthly.maintenance.price">29</span></span>
+            <span class="monthly-period" data-i18n="monthly.per.month">/month</span>
+          </div>
+          <a href="#contact" class="monthly-cta" data-i18n="monthly.cta">Add On →</a>
+        </div>
+        <div class="monthly-card highlighted">
+          <div class="monthly-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="monthly-info">
+            <h4 data-i18n="monthly.analytics.title">Performance &amp; Results Analysis</h4>
+            <p data-i18n="monthly.analytics.desc">Monthly report on traffic, conversions, SEO ranking, and user behaviour — with clear recommendations to keep improving your results.</p>
+          </div>
+          <div class="monthly-price">
+            <span class="monthly-amount"><span class="monthly-currency">€</span><span data-i18n="monthly.analytics.price">49</span></span>
+            <span class="monthly-period" data-i18n="monthly.per.month">/month</span>
+          </div>
+          <a href="#contact" class="monthly-cta" data-i18n="monthly.cta">Add On →</a>
+        </div>
+      </div>
+    </div>
+    <div class="pricing-note">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <span data-i18n="pricing.note">All prices are significantly below market average. Your idea deserves to come to life — without breaking the bank.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========= SERVICES ========= -->
+<section class="section services-section" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="services.tag">What I Do</span>
+      <h2 class="section-title" data-i18n="services.title">End-to-End Digital Solutions</h2>
+      <p class="section-desc" data-i18n="services.desc">From the first sketch to the final launch — I handle everything. No constraints, just results.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-service="web">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+        </div>
+        <h3 data-i18n="service.web.title">Web Development</h3>
+        <p data-i18n="service.web.desc">Custom websites and web apps built to perform. Fast, responsive, and tailored to your goals.</p>
+        <ul class="service-features">
+          <li data-i18n="service.web.f1">Landing Pages & Corporate Sites</li>
+          <li data-i18n="service.web.f2">E-commerce Solutions</li>
+          <li data-i18n="service.web.f3">Web Applications</li>
+          <li data-i18n="service.web.f4">SEO-Optimized Development</li>
+        </ul>
+        <div class="service-card-footer">
+          <span class="service-cta" data-i18n="service.learn">Learn more →</span>
+        </div>
+      </div>
+      <div class="service-card featured" data-service="brand">
+        <div class="featured-badge" data-i18n="service.popular">Most Requested</div>
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+        </div>
+        <h3 data-i18n="service.brand.title">Brand & Design</h3>
+        <p data-i18n="service.brand.desc">Complete brand identities that stand out. Visual systems that tell your story and convert visitors into customers.</p>
+        <ul class="service-features">
+          <li data-i18n="service.brand.f1">Logo & Visual Identity</li>
+          <li data-i18n="service.brand.f2">Brand Strategy & Guidelines</li>
+          <li data-i18n="service.brand.f3">Social Media Design</li>
+          <li data-i18n="service.brand.f4">Marketing Materials</li>
+        </ul>
+        <div class="service-card-footer">
+          <span class="service-cta" data-i18n="service.learn">Learn more →</span>
+        </div>
+      </div>
+      <div class="service-card" data-service="ecom">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </div>
+        <h3 data-i18n="service.ecom.title">E-commerce</h3>
+        <p data-i18n="service.ecom.desc">Online stores that sell while you sleep. Complete setup, from product catalogue to payment integration.</p>
+        <ul class="service-features">
+          <li data-i18n="service.ecom.f1">Store Setup & Configuration</li>
+          <li data-i18n="service.ecom.f2">Dropshipping Solutions</li>
+          <li data-i18n="service.ecom.f3">Payment Integration</li>
+          <li data-i18n="service.ecom.f4">Marketing & Ads Optimization</li>
+        </ul>
+        <div class="service-card-footer">
+          <span class="service-cta" data-i18n="service.learn">Learn more →</span>
+        </div>
+      </div>
+      <div class="service-card" data-service="consult">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3 data-i18n="service.consult.title">Tech Consulting</h3>
+        <p data-i18n="service.consult.desc">Strategic guidance to align your technology with your business goals. Let's build a plan that works.</p>
+        <ul class="service-features">
+          <li data-i18n="service.consult.f1">Digital Strategy</li>
+          <li data-i18n="service.consult.f2">Technology Audits</li>
+          <li data-i18n="service.consult.f3">Project Management</li>
+          <li data-i18n="service.consult.f4">Market Analysis</li>
+        </ul>
+        <div class="service-card-footer">
+          <span class="service-cta" data-i18n="service.learn">Learn more →</span>
+        </div>
+      </div>
+    </div>
+    <div class="process-strip">
+      <div class="process-step">
+        <div class="process-num">01</div>
+        <div class="process-info">
+          <strong data-i18n="process.s1.title">Discovery Call</strong>
+          <span data-i18n="process.s1.desc">We talk through your vision</span>
+        </div>
+      </div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">
+        <div class="process-num">02</div>
+        <div class="process-info">
+          <strong data-i18n="process.s2.title">Strategy & Plan</strong>
+          <span data-i18n="process.s2.desc">Clear roadmap, no surprises</span>
+        </div>
+      </div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">
+        <div class="process-num">03</div>
+        <div class="process-info">
+          <strong data-i18n="process.s3.title">Build & Iterate</strong>
+          <span data-i18n="process.s3.desc">You see every step of progress</span>
+        </div>
+      </div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">
+        <div class="process-num">04</div>
+        <div class="process-info">
+          <strong data-i18n="process.s4.title">Launch & Support</strong>
+          <span data-i18n="process.s4.desc">Live and growing together</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= SKILLS ========= -->
+<section class="section skills-section" id="skills">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="skills.tag">Tech Stack</span>
+      <h2 class="section-title" data-i18n="skills.title">Tools of the Trade</h2>
+      <p class="section-desc" data-i18n="skills.desc">A versatile toolkit honed through real projects and continuous learning.</p>
+    </div>
+    <div class="skills-universe">
+      <div class="skills-category">
+        <h3 class="category-title" data-i18n="skills.cat.frontend">Frontend</h3>
+        <div class="skills-row">
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"/>
+            <span>HTML5</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"/>
+            <span>CSS3</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/>
+            <span>JavaScript</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
+            <span>React</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript"/>
+            <span>TypeScript</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind"/>
+            <span>Tailwind</span>
+          </div>
+        </div>
+      </div>
+      <div class="skills-category">
+        <h3 class="category-title" data-i18n="skills.cat.backend">Backend</h3>
+        <div class="skills-row">
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#"/>
+            <span>C#</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"/>
+            <span>Java</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/>
+            <span>Python</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"/>
+            <span>Node.js</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"/>
+            <span>MySQL</span>
+          </div>
+        </div>
+      </div>
+      <div class="skills-category">
+        <h3 class="category-title" data-i18n="skills.cat.design">Design & Tools</h3>
+        <div class="skills-row">
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma"/>
+            <span>Figma</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Photoshop"/>
+            <span>Photoshop</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/>
+            <span>Git</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="WordPress"/>
+            <span>WordPress</span>
+          </div>
+          <div class="skill-pill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/shopify/shopify-original.svg" alt="Shopify"/>
+            <span>Shopify</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="skill-bars">
+      <div class="skill-bar-item">
+        <div class="skill-bar-header">
+          <span data-i18n="skillbar.webdev">Web Development</span>
+          <span>90%</span>
+        </div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-header">
+          <span data-i18n="skillbar.design">Design / Branding</span>
+          <span>85%</span>
+        </div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-header">
+          <span data-i18n="skillbar.csharp">C# / Java / Python</span>
+          <span>75%</span>
+        </div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-header">
+          <span data-i18n="skillbar.ecom">E-commerce Management</span>
+          <span>88%</span>
+        </div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= PORTFOLIO ========= -->
+<section class="section portfolio-section" id="portfolio">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="portfolio.tag">Portfolio</span>
+      <h2 class="section-title" data-i18n="portfolio.title">Work That Speaks</h2>
+      <p class="section-desc" data-i18n="portfolio.desc">A selection of projects showcasing my range across web development, branding, and e-commerce.</p>
+    </div>
+    <div class="portfolio-filter">
+      <button class="filter-btn active" data-filter="all" data-i18n="filter.all">All</button>
+      <button class="filter-btn" data-filter="web" data-i18n="filter.web">Web Dev</button>
+      <button class="filter-btn" data-filter="brand" data-i18n="filter.brand">Branding</button>
+      <button class="filter-btn" data-filter="ecom" data-i18n="filter.ecom">E-commerce</button>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-card" data-category="web brand">
+        <div class="portfolio-card-visual" style="background: linear-gradient(135deg, #0a1628, #12284a, #0f3460);">
+          <div class="portfolio-preview">
+            <div class="pp-browser">
+              <div class="pp-browser-bar"><span></span><span></span><span></span></div>
+              <div class="pp-browser-content">
+                <div class="pp-hero-block" style="background:linear-gradient(135deg,#1a3a6c,#2563eb)"></div>
+                <div class="pp-text-lines"><div></div><div></div><div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card-body">
+          <div class="portfolio-tags">
+            <span class="ptag" data-i18n="ptag.web">Web Dev</span>
+            <span class="ptag" data-i18n="ptag.brand">Branding</span>
+          </div>
+          <h3 data-i18n="project.alvaroauto.title">Alvaroauto &mdash; Website &amp; Brand Identity</h3>
+          <p data-i18n="project.alvaroauto.desc">Complete website development and brand identity for an automotive company in Pombal. From concept to launch &mdash; responsive, conversion-focused, and still live today.</p>
+          <div class="portfolio-card-footer">
+            <span class="portfolio-year">2022&ndash;2023</span>
+            <button class="view-project" data-i18n="project.view">View Project &rarr;</button>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-card" data-category="ecom">
+        <div class="portfolio-card-visual" style="background: linear-gradient(135deg, #0d1117, #1c2943, #0d2137);">
+          <div class="portfolio-preview">
+            <div class="pp-browser">
+              <div class="pp-browser-bar"><span></span><span></span><span></span></div>
+              <div class="pp-browser-content">
+                <div class="pp-hero-block" style="background:linear-gradient(135deg,#1a3a5c,#2980b9)"></div>
+                <div class="pp-text-lines"><div></div><div></div><div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card-body">
+          <div class="portfolio-tags">
+            <span class="ptag" data-i18n="ptag.ecom">E-commerce</span>
+          </div>
+          <h3 data-i18n="project.beatband.title">Beatband &mdash; Dropshipping Store</h3>
+          <p data-i18n="project.beatband.desc">Launched and fully managed a dropshipping e-commerce store. Product sourcing, store setup, ad campaigns, and customer management &mdash; built and run from scratch.</p>
+          <div class="portfolio-card-footer">
+            <span class="portfolio-year">2024</span>
+            <button class="view-project" data-i18n="project.view">View Project &rarr;</button>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-card" data-category="brand ecom">
+        <div class="portfolio-card-visual" style="background: linear-gradient(135deg, #1a0a2e, #2d1b69, #11052c);">
+          <div class="portfolio-preview">
+            <div class="pp-browser">
+              <div class="pp-browser-bar"><span></span><span></span><span></span></div>
+              <div class="pp-browser-content">
+                <div class="pp-hero-block" style="background:linear-gradient(135deg,#6c3483,#9b59b6)"></div>
+                <div class="pp-text-lines"><div></div><div></div><div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card-body">
+          <div class="portfolio-tags">
+            <span class="ptag" data-i18n="ptag.brand">Branding</span>
+            <span class="ptag" data-i18n="ptag.ecom">E-commerce</span>
+          </div>
+          <h3 data-i18n="project.clothing.title">Personal Clothing Brand</h3>
+          <p data-i18n="project.clothing.desc">Building my own clothing brand from scratch &mdash; visual identity, social media strategy, e-commerce setup, and full brand management. An active testing ground for every skill I offer.</p>
+          <div class="portfolio-card-footer">
+            <span class="portfolio-year" data-i18n="project.ongoing">Ongoing</span>
+            <button class="view-project" data-i18n="project.view">View Project &rarr;</button>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-card" data-category="brand">
+        <div class="portfolio-card-visual" style="background: linear-gradient(135deg, #0a1628, #1b2838, #2a475e);">
+          <div class="portfolio-preview">
+            <div class="pp-browser">
+              <div class="pp-browser-bar"><span></span><span></span><span></span></div>
+              <div class="pp-browser-content">
+                <div class="pp-hero-block" style="background:linear-gradient(135deg,#c0392b,#e74c3c)"></div>
+                <div class="pp-text-lines"><div></div><div></div><div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card-body">
+          <div class="portfolio-tags">
+            <span class="ptag" data-i18n="ptag.brand">Branding</span>
+            <span class="ptag" data-i18n="ptag.design">Design</span>
+          </div>
+          <h3 data-i18n="project.bpingo.title">BP &amp; Pingo Doce &mdash; Promotional Design</h3>
+          <p data-i18n="project.bpingo.desc">Created Christmas promotional posters displayed in-store at BP and Pingo Doce &amp; Go across Pombal. Commercial design with a focus on visual impact and retail audience.</p>
+          <div class="portfolio-card-footer">
+            <span class="portfolio-year">2024</span>
+            <button class="view-project" data-i18n="project.view">View Project &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= EXPERIENCE ========= -->
+<section class="section experience-section" id="experience">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="exp.tag">Experience</span>
+      <h2 class="section-title" data-i18n="exp.title">The Journey So Far</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <span class="timeline-date" data-i18n="exp.current">Present</span>
+            <span class="timeline-badge active" data-i18n="exp.active">Active</span>
+          </div>
+          <h3 data-i18n="exp.brand.title">Founder &mdash; Personal Clothing Brand</h3>
+          <p class="timeline-company" data-i18n="exp.brand.company">Personal Project</p>
+          <p data-i18n="exp.brand.desc">Building a clothing brand from scratch: visual identity, social media strategy, e-commerce setup, and full brand management. Applying skills in branding, marketing, and project management.</p>
+        </div>
+      </div>
+      <div class="timeline-item right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <span class="timeline-date">2023&ndash;2024</span>
+          </div>
+          <h3 data-i18n="exp.iscac.title">Consultant &amp; Manager &mdash; Technology Dept.</h3>
+          <p class="timeline-company">ISCAC Junior Solutions | Coimbra</p>
+          <p data-i18n="exp.iscac.desc">Led the technology department of ISCAC's junior enterprise. Managed tech consulting projects, coordinated team efforts, and delivered strategic digital solutions to business clients.</p>
+        </div>
+      </div>
+      <div class="timeline-item left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <span class="timeline-date">2024</span>
+          </div>
+          <h3 data-i18n="exp.beatband.title">E-commerce Manager &mdash; Beatband</h3>
+          <p class="timeline-company" data-i18n="exp.personal">Personal Project</p>
+          <p data-i18n="exp.beatband.desc">Launched and fully managed a dropshipping business. Product sourcing, store setup, customer service, market analysis, and digital advertising campaigns.</p>
+        </div>
+      </div>
+      <div class="timeline-item right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <span class="timeline-date">2024</span>
+          </div>
+          <h3 data-i18n="exp.designer.title">Graphic Designer</h3>
+          <p class="timeline-company">BP &amp; Pingo Doce &amp; Go | Pombal</p>
+          <p data-i18n="exp.designer.desc">Designed Christmas promotional materials displayed in physical stores across Pombal. Commercial design focused on visual impact and brand consistency.</p>
+        </div>
+      </div>
+      <div class="timeline-item left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <span class="timeline-date">2022&ndash;2023</span>
+          </div>
+          <h3 data-i18n="exp.alvaroauto.title">Web Developer &amp; Brand Designer &mdash; Alvaroauto</h3>
+          <p class="timeline-company">Alvaroauto | Pombal</p>
+          <p data-i18n="exp.alvaroauto.desc">Developed the company website from concept to launch. Built the visual identity and brand system, applying skills in web development, design, digital marketing, and programming.</p>
+        </div>
+      </div>
+    </div>
+    <div class="education-strip">
+      <h3 data-i18n="edu.title">Education</h3>
+      <div class="edu-cards">
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-info">
+            <strong data-i18n="edu.degree">BSc in Management Informatics</strong>
+            <span>Coimbra Business School | ISCAC</span>
+            <span class="edu-date">2022 – Present</span>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon">📜</div>
+          <div class="edu-info">
+            <strong data-i18n="edu.cambridge">Cambridge C1 Advanced</strong>
+            <span data-i18n="edu.cambridge.sub">English Certificate</span>
+            <span class="edu-date">Certified</span>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon">🏫</div>
+          <div class="edu-info">
+            <strong data-i18n="edu.secondary">Secondary Education</strong>
+            <span>Escola Secundária de Pombal</span>
+            <span class="edu-date">2017–2020</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= BEYOND DEV ========= -->
+<section class="section beyond-section" id="beyond">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="beyond.tag">Beyond Dev</span>
+      <h2 class="section-title" data-i18n="beyond.title">Why My Character Matters for Your Project</h2>
+      <p class="section-desc" data-i18n="beyond.desc">Technical skills get the job done. Character determines how it gets done — on time, under pressure, and exactly as promised.</p>
+    </div>
+    <div class="beyond-grid">
+      <div class="beyond-card champion">
+        <div class="beyond-card-glow"></div>
+        <div class="beyond-emoji">🏆</div>
+        <div class="beyond-medal">WORLD CHAMPION</div>
+        <h3 data-i18n="beyond.futsal.title">World Champion — School Futsal</h3>
+        <p data-i18n="beyond.futsal.desc">Represented Portugal at the FISEC World Games in Bucharest (2019) and brought home the gold. I know what it takes to perform at the highest level when there's no room for error.</p>
+        <div class="beyond-impact" data-i18n="beyond.futsal.impact">→ When your launch date is non-negotiable, I don't crack. I deliver.</div>
+        <div class="beyond-tags">
+          <span data-i18n="tag.pressure">Performance Under Pressure</span>
+          <span data-i18n="tag.focus">Laser Focus</span>
+          <span data-i18n="tag.clutch">Clutch Execution</span>
+        </div>
+      </div>
+      <div class="beyond-card">
+        <div class="beyond-emoji">⚽</div>
+        <h3 data-i18n="beyond.sports.title">16 Years as a Competitive Athlete</h3>
+        <p data-i18n="beyond.sports.desc">Swimming from age 3. Football captain for multiple seasons. Winning titles across two sports. For 16 years I trained, led, adapted — and never quit halfway through.</p>
+        <div class="beyond-impact" data-i18n="beyond.sports.impact">→ Your project won't be abandoned halfway. I see things through to the end.</div>
+        <div class="beyond-tags">
+          <span data-i18n="tag.discipline">Discipline</span>
+          <span data-i18n="tag.captain">Team Captain</span>
+          <span data-i18n="tag.resilience">Resilience</span>
+        </div>
+      </div>
+      <div class="beyond-card">
+        <div class="beyond-emoji">🤝</div>
+        <h3 data-i18n="beyond.promo.title">Trained to Read People</h3>
+        <p data-i18n="beyond.promo.desc">Promotional work (2017–2020) taught me to listen before speaking, understand what people actually need (not what they say), and adapt fast in high-pressure, face-to-face situations.</p>
+        <div class="beyond-impact" data-i18n="beyond.promo.impact">→ You'll never feel like I'm not listening. Your vision stays at the centre.</div>
+        <div class="beyond-tags">
+          <span data-i18n="tag.communication">Communication</span>
+          <span data-i18n="tag.adaptability">Adaptability</span>
+          <span data-i18n="tag.proactive">Proactive</span>
+        </div>
+      </div>
+      <div class="beyond-card">
+        <div class="beyond-emoji">📚</div>
+        <h3 data-i18n="beyond.self.title">Self-Taught by Choice</h3>
+        <p data-i18n="beyond.self.desc">Most of my skills were built outside classrooms — through real projects, failure, and persistence. I don't wait for someone to teach me. I find the solution because there's no other option.</p>
+        <div class="beyond-impact" data-i18n="beyond.self.impact">→ If your project needs something new, I'll learn it. Fast. Without excuses.</div>
+        <div class="beyond-tags">
+          <span data-i18n="tag.selfdriven">Self-Driven</span>
+          <span data-i18n="tag.curious">Curious</span>
+          <span data-i18n="tag.growth">Growth Mindset</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= PRICING ========= -->
+<section class="section pricing-section" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="pricing.tag">Pricing</span>
+      <h2 class="section-title" data-i18n="pricing.title">Real Value. Fair Prices.</h2>
+      <p class="section-desc" data-i18n="pricing.desc">Premium quality at prices that make sense. No hidden fees, no inflated agency rates — just results you can afford.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3 data-i18n="plan.starter.name">Starter</h3>
+          <div class="pricing-amount">
+            <span class="price-currency">€</span>
+            <span class="price-value">199</span>
+          </div>
+          <p data-i18n="plan.starter.sub">Perfect for small businesses & individuals</p>
+        </div>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f1">1–3 Page Website</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f2">Responsive Design</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f3">Contact Form Integration</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f4">SEO Basics</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.starter.f5">1 Month Support</span></li>
+        </ul>
+        <a href="#contact" class="pricing-cta outline" data-i18n="plan.cta">Get Started</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="pricing-badge" data-i18n="plan.popular">Most Popular</div>
+        <div class="pricing-header">
+          <h3 data-i18n="plan.pro.name">Professional</h3>
+          <div class="pricing-amount">
+            <span class="price-currency">€</span>
+            <span class="price-value">499</span>
+          </div>
+          <p data-i18n="plan.pro.sub">For growing businesses that need more</p>
+        </div>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f1">Up to 8 Pages</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f2">Custom Design & Animations</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f3">CMS Integration</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f4">Advanced SEO</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f5">Brand Identity Design</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f6">3 Months Support</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.pro.f7">Performance Analytics</span></li>
+        </ul>
+        <a href="#contact" class="pricing-cta" data-i18n="plan.cta">Get Started</a>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3 data-i18n="plan.custom.name">Custom</h3>
+          <div class="pricing-amount">
+            <span class="price-currency"></span>
+            <span class="price-value" style="font-size:2rem;" data-i18n="plan.custom.price">Let's Talk</span>
+          </div>
+          <p data-i18n="plan.custom.sub">Complex projects tailored to your needs</p>
+        </div>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f1">E-commerce Stores</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f2">Full Brand Identity</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f3">Web Application</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f4">Marketing Strategy</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f5">Ongoing Monthly Retainer</span></li>
+          <li><span class="check">✓</span> <span data-i18n="plan.custom.f6">Priority Support</span></li>
+        </ul>
+        <a href="#contact" class="pricing-cta outline" data-i18n="plan.contact">Contact Me</a>
+      </div>
+    </div>
+    <div class="pricing-note">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <span data-i18n="pricing.note">All prices are significantly below market average. Your idea deserves to come to life — without breaking the bank.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========= TESTIMONIALS ========= -->
+<section class="section testimonials-section" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="testimonials.tag">Testimonials</span>
+      <h2 class="section-title" data-i18n="testimonials.title">What Clients Say</h2>
+    </div>
+    <div class="testimonials-carousel">
+      <div class="testimonial-track" id="testimonial-track">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-i18n="t1.text">"Bernardo delivered our website in record time and the result exceeded every expectation. He understood our vision perfectly and brought creativity we didn't even know we needed. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AO</div>
+            <div class="author-info">
+              <strong data-i18n="t1.name">Álvaro Oliveira</strong>
+              <span>Alvaroauto, Pombal</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-i18n="t2.text">"Working with Bernardo was incredibly smooth. He always kept us informed throughout the process, was open to feedback, and delivered a brand we're truly proud of. Responsive, talented, and really goes the extra mile."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MF</div>
+            <div class="author-info">
+              <strong data-i18n="t2.name">Maria Fernandes</strong>
+              <span data-i18n="t2.role">Small Business Owner</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-i18n="t3.text">"The value for the price is unbeatable. We got a professional, modern website that's already bringing in customers — and at a price no agency could match. Bernardo is the real deal."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RC</div>
+            <div class="author-info">
+              <strong data-i18n="t3.name">Ricardo Costa</strong>
+              <span data-i18n="t3.role">Entrepreneur</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text" data-i18n="t4.text">"From the very first conversation, Bernardo was collaborative, professional, and genuinely interested in making my business succeed. The website launched on time and performs brilliantly. I couldn't ask for more."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SP</div>
+            <div class="author-info">
+              <strong data-i18n="t4.name">Sofia Pinto</strong>
+              <span data-i18n="t4.role">Fitness Coach</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prev-btn" aria-label="Previous">←</button>
+        <div class="carousel-dots" id="carousel-dots"></div>
+        <button class="carousel-btn" id="next-btn" aria-label="Next">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= CONTACT ========= -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="contact.tag">Contact</span>
+      <h2 class="section-title" data-i18n="contact.title">Let's Build Something Great</h2>
+      <p class="section-desc" data-i18n="contact.desc">Have an idea? A project? Just want to chat? I reply within 24 hours.</p>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.92 17z"/></svg>
+            </div>
+            <div>
+              <span class="contact-label" data-i18n="contact.phone">Phone</span>
+              <a href="tel:+351967449821" class="contact-value">+351 967 449 821</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:bernardo.henriques02@gmail.com" class="contact-value">bernardo.henriques02@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com" target="_blank" class="contact-value" data-i18n="contact.linkedin">Connect on LinkedIn</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="contact-label" data-i18n="contact.location">Location</span>
+              <span class="contact-value">Pombal, Leiria, Portugal</span>
+            </div>
+          </div>
+        </div>
+        <div class="availability-strip">
+          <div class="avail-dot"></div>
+          <span data-i18n="contact.available">Available for new projects — Let's connect!</span>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="contact-name" data-i18n="form.name">Your Name</label>
+          <input type="text" id="contact-name" name="name" required autocomplete="name" data-i18n-placeholder="form.name.ph"/>
+        </div>
+        <div class="form-group">
+          <label for="contact-email" data-i18n="form.email">Email Address</label>
+          <input type="email" id="contact-email" name="email" required autocomplete="email" data-i18n-placeholder="form.email.ph"/>
+        </div>
+        <div class="form-group">
+          <label for="contact-service" data-i18n="form.service">Service Interested In</label>
+          <select id="contact-service" name="service">
+            <option value="" data-i18n="form.service.ph">Select a service...</option>
+            <option value="web" data-i18n="form.service.web">Web Development</option>
+            <option value="brand" data-i18n="form.service.brand">Brand & Design</option>
+            <option value="ecom" data-i18n="form.service.ecom">E-commerce</option>
+            <option value="consult" data-i18n="form.service.consult">Consulting</option>
+            <option value="other" data-i18n="form.service.other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="contact-message" data-i18n="form.message">Your Message</label>
+          <textarea id="contact-message" name="message" rows="5" required data-i18n-placeholder="form.message.ph"></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="form-submit">
+          <span data-i18n="form.send">Send Message</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+        <div class="form-success" id="form-success">
+          <span>✓</span> <span data-i18n="form.success">Message sent! I'll be in touch within 24 hours.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ========= FOOTER ========= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-text">BH</span>
+        <p data-i18n="footer.tagline">Building the web, one pixel at a time.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero" data-i18n="nav.home">Home</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="tel:+351967449821" aria-label="Phone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.92 17z"/></svg>
+        </a>
+        <a href="mailto:bernardo.henriques02@gmail.com" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Bernardo Henriques. <span data-i18n="footer.rights">All rights reserved.</span></span>
+      <span data-i18n="footer.made">Made with ❤️ in Portugal</span>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
